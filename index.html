@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin (Junyu) Li</title>
+<meta name="description" content="Austin (Junyu) Li, PhD candidate in Financial Economics at University College London. Corporate finance, market microstructure, quantitative research.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23faf8f3'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' text-anchor='middle' fill='%231c1c1c'>AL</text></svg>">
+<style>
+:root{--ink:#1c1c1c;--mute:#6b6b6b;--rule:#d9d4c7;--bg:#faf8f3;--acc:#8b1e1e;--blue:#1f4e79}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:0 24px 48px}
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid var(--rule)}
+a:hover{color:var(--acc);border-bottom-color:var(--acc)}
+section{padding:40px 0 36px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:none}
+h1{font-size:34px;line-height:1.2;margin:0 0 6px;font-weight:normal}
+h2{font-size:24px;line-height:1.25;margin:0 0 16px;font-weight:normal}
+h3{font-size:18px;margin:18px 0 6px;font-weight:normal}
+.k{font-variant:small-caps;letter-spacing:.06em;color:var(--mute);font-size:14px;margin-bottom:6px}
+p{margin:0 0 14px}
+.small{font-size:15px;color:var(--mute)}
+header{display:grid;grid-template-columns:1fr 200px;gap:32px;align-items:start;padding:56px 0 40px;border-bottom:1px solid var(--rule)}
+header img{width:200px;height:250px;object-fit:cover;display:block;border:1px solid var(--rule);background:#fff}
+.role{font-size:18px;color:var(--mute);margin:0 0 18px}
+nav{font-size:15px;color:var(--mute);margin-top:6px}
+nav a{margin-right:14px;border-bottom:none}
+.paper{border:1px solid var(--rule);background:#fff;padding:18px 20px;margin:0 0 14px}
+.paper h3{margin:0 0 6px;font-size:19px}
+.status{font-size:14px;color:var(--mute);font-variant:small-caps;letter-spacing:.05em}
+.entry{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline}
+.entry .date{color:var(--mute);font-size:15px;white-space:nowrap}
+.entry+p{margin-top:4px}
+ul{padding-left:20px;margin:0 0 12px}
+li{margin-bottom:8px}
+.repos li b{font-weight:normal;font-family:Menlo,Consolas,monospace;font-size:15px}
+.cv{display:flex;gap:14px;flex-wrap:wrap}
+.cv a{border:1px solid var(--rule);background:#fff;padding:10px 16px;border-radius:2px}
+footer{padding:20px 0;font-size:14px;color:var(--mute)}
+@media(max-width:640px){header{grid-template-columns:1fr;padding-top:36px}header img{width:150px;height:188px;order:-1}h1{font-size:28px}.entry{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div>
+    <h1>Austin (Junyu) Li</h1>
+    <p class="role">PhD candidate in Financial Economics<br>University College London</p>
+    <p>I study corporate takeovers and the information carried by stock prices: how trading, disclosure and competition among bidders shape who acquires whom and what shareholders receive. I also work as a quantitative researcher on futures and options markets.</p>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#quant">Quantitative research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <img src="headshot.jpg" alt="Portrait of Austin Li">
+</header>
+
+<section id="about">
+  <div class="k">About</div>
+  <p>I am a PhD candidate in Financial Economics at University College London, supervised by Alex Gorbenko and Ming Yang. I hold an MSc in Economics from the London School of Economics and a BA in Political Science and Economics from Vanderbilt University.</p>
+  <p>My fields are corporate finance, market microstructure, asset pricing and quantitative finance. Since 2025 I have combined the PhD with quantitative research under Dr Brian Healy, first at Knollwood Research and Trading and now at Decision Science.</p>
+</section>
+
+<section id="research">
+  <div class="k">Research</div>
+  <div class="paper">
+    <h3>Competition Creates Competition: Stock Prices and the Discovery of Takeover Bidders</h3>
+    <div class="status">Work in progress</div>
+    <p style="margin-top:10px">A theoretical takeover model in which informed stock trading feeds back into bidders' decisions to prepare acquisitions. The paper studies how competition from an incumbent bidder changes price informativeness, the participation of further bidders, and the proceeds received by target shareholders.</p>
+  </div>
+  <h3>Ongoing project</h3>
+  <p><b>Two-stage M&amp;A auctions</b>, with Alex Gorbenko. Bayesian estimation of a two-stage auction model with an informal and a formal bidding stage, accounting for unobserved heterogeneity and selection into formal-stage entry. Estimation uses a JAX likelihood, BlackJAX NUTS sampling, quadrature over unobserved heterogeneity and data augmentation, with parallel chains, Monte Carlo evaluation and convergence diagnostics. The empirical side builds an extraction and review workflow for the bidding histories in SEC merger filings, with every extracted fact anchored to filing text.</p>
+</section>
+
+<section id="quant">
+  <div class="k">Quantitative research</div>
+
+  <div class="entry"><h3>Quantitative Researcher, Decision Science</h3><span class="date">Aug 2026 – present</span></div>
+  <p>Options forecasting and execution research. I compare options-based and price-history models for intraday volatility and index returns, using chronological evaluation, block-bootstrap inference and latency sensitivity checks, and test whether forecasts survive contact with bid–ask costs, fees and execution delays in retrospective trading simulations. I also build the research data layer: Python and AWS pipelines with Parquet conversion, schema and row-count validation and manifest reconciliation, including a reduction of roughly 225 million option quotes to 5 million with checks that the registered simulation results were preserved.</p>
+
+  <div class="entry"><h3>Quantitative Researcher, Knollwood Research and Trading</h3><span class="date">Jan 2025 – Aug 2026</span></div>
+  <p>Futures research across ten commodities: minute-bar ingestion, expiry-ranked curves, calendar spreads and causal rolling signals. Evaluated crude-oil butterfly strategies on 373 million one-second bars with walk-forward validation, transaction-cost sensitivity and multiple-testing controls, and compared Momentum Transformer and LSTM models against momentum baselines. Built an international dividend-capture panel of roughly 101,000 events across eight markets, and reconciled 47,715 dividend events across independent data sources.</p>
+
+  <div class="entry"><h3>Research Assistant, Chinese University of Hong Kong</h3><span class="date">2023 – 2024</span></div>
+  <p>Semi-parametric estimation and inference for single-index models with high-dimensional covariates, implemented in R and C++ and benchmarked against OLS, logit, lasso and random forests.</p>
+
+  <div class="entry"><h3>Research Associate, UK Energy Research Centre</h3><span class="date">2022 – 2023</span></div>
+  <p>Residential consumers' access to credit and financial assistance, using the English Housing Survey and the Wealth and Assets Survey, with price-elasticity models of energy demand. Presented findings in the UK Parliament on two occasions.</p>
+
+  <h3>Code</h3>
+  <ul class="repos">
+    <li><a href="https://github.com/AustinJunyuLi/Informal_bids"><b>Informal_bids</b></a> — Bayesian estimation of two-stage informal-to-formal auction screening models with BlackJAX NUTS: single fits, Monte Carlo grids with Parquet checkpoints and publication figures.</li>
+    <li><a href="https://github.com/AustinJunyuLi/SEC_extract"><b>SEC_extract</b></a> — Extraction of bidding histories from the Background sections of SEC merger filings into a relational deal graph, with a rulebook-driven validator and evidence quotes for every claim.</li>
+    <li><a href="https://github.com/AustinJunyuLi/RL_Trade"><b>RL_Trade</b></a> — Statistical-arbitrage spread discovery in commodity futures (PCA factor removal, Johansen tests) with reinforcement-learning position management and walk-forward validation.</li>
+    <li><a href="https://github.com/AustinJunyuLi/FutureAnalysis"><b>FutureAnalysis</b></a> — Minute-level futures aggregation, front and next contract detection, calendar spreads and institutional roll-activity signals.</li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <div class="k">Teaching</div>
+  <div class="entry"><h3>Teaching Assistant, Further Quantitative Methods (MSIN0302), MSc Finance</h3><span class="date">2024 – present</span></div>
+  <p>University College London. Weekly tutorials, examination and group-project marking.</p>
+  <div class="entry"><h3>Quantitative Tutor, MSc Law and Finance</h3><span class="date">Apr 2026 – present</span></div>
+  <p>UCL Faculty of Laws.</p>
+</section>
+
+<section id="cv">
+  <div class="k">Curriculum vitae</div>
+  <div class="cv">
+    <a href="cv/Austin_Li_CV.pdf">Academic CV (PDF)</a>
+    <a href="cv/Austin_Li_CV_quant.pdf">Quantitative research CV (PDF)</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="k">Contact</div>
+  <p><a href="mailto:junyu.li.24@ucl.ac.uk">junyu.li.24@ucl.ac.uk</a><br>
+  <a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn</a> · <a href="https://github.com/AustinJunyuLi">GitHub</a></p>
+  <p class="small">University College London, Gower Street, London WC1E 6BT</p>
+</section>
+
+<footer>Austin (Junyu) Li · updated September 2026</footer>
+</main>
+</body>
+</html>
