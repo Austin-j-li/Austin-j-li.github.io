@@ -4,7 +4,7 @@ pages:
   image: alpine:latest
   script:
     - mkdir -p public
-    - cp -r index.html headshot.jpg cv public/
+    - cp -r index.html 404.html headshot.jpg cv assets public/
   artifacts:
     paths:
       - public

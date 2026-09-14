@@ -1,103 +1,132 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Austin (Junyu) Li</title>
-<meta name="description" content="Austin (Junyu) Li, PhD candidate in Financial Economics at University College London. Corporate takeovers, information in stock prices, quantitative research.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23faf8f3'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' text-anchor='middle' fill='%231a1a1a'>AL</text></svg>">
-<style>
-:root{--ink:#1c1c1c;--mute:#6b6b6b;--rule:#d9d4c7;--bg:#faf8f3;--acc:#8b1e1e;--blue:#1f4e79}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",serif}
-main{max-width:760px;margin:0 auto;padding:0 24px 48px}
-a{color:var(--blue);text-decoration:none;border-bottom:1px solid var(--rule)}
-a:hover{color:var(--acc);border-bottom-color:var(--acc)}
-a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-p{margin:0 0 14px}
-h1{font-size:34px;line-height:1.2;margin:0 0 6px;font-weight:normal}
-h2{font-variant:small-caps;letter-spacing:.06em;color:var(--mute);font-size:15px;font-weight:normal;margin:0 0 14px;padding-top:40px;border-top:1px solid var(--rule)}
-h3{font-size:18px;margin:18px 0 6px;font-weight:normal}
-.role{font-size:18px;color:var(--mute);margin:0 0 18px}
-.links{font-size:15px;color:var(--mute);margin:0 0 6px}
-.links a{margin-right:14px;border-bottom:none}
-header{display:grid;grid-template-columns:1fr 200px;gap:32px;align-items:start;padding:56px 0 36px}
-header img{width:200px;height:250px;object-fit:cover;display:block;border:1px solid var(--rule);background:#fff}
-.date{color:var(--mute);font-size:15px;margin-left:8px}
-.status{font-size:14px;color:var(--mute);font-variant:small-caps;letter-spacing:.05em;margin:0 0 10px}
-.paper{border:1px solid var(--rule);background:#fff;padding:18px 20px;margin:0 0 22px}
-.paper h3{margin:0 0 6px;font-size:19px}
-.paper .abstract{font-size:16px}
-.paper .links{margin:4px 0 0}
-ul{padding-left:20px;margin:0 0 12px}
-li{margin-bottom:8px}
-.projects li a{font-family:Menlo,Consolas,monospace;font-size:15px}
-footer{padding:36px 0 0;font-size:14px;color:var(--mute);border-top:1px solid var(--rule);margin-top:40px}
-@media(max-width:640px){header{grid-template-columns:1fr;padding-top:36px}header img{width:150px;height:188px;order:-1}h1{font-size:28px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Austin (Junyu) Li — Financial Economics, UCL</title>
+  <meta name="description" content="Austin (Junyu) Li is a PhD candidate in Financial Economics at UCL. Research on corporate takeovers, information in stock prices, and quantitative finance.">
+  <meta name="theme-color" content="#f8f6f0">
+  <link rel="canonical" href="https://austin-li.gitlab.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Austin (Junyu) Li — Financial Economics, UCL">
+  <meta property="og:description" content="Corporate takeovers, information in stock prices, and quantitative research. Papers, code, and curriculum vitae.">
+  <meta property="og:url" content="https://austin-li.gitlab.io/">
+  <meta property="og:image" content="https://austin-li.gitlab.io/headshot.jpg">
+  <meta property="og:image:alt" content="Portrait of Austin Li">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
-<body>
-<main>
-
-<header>
-  <div>
-    <h1>Austin (Junyu) Li</h1>
-    <p class="role">PhD candidate in Financial Economics<br>University College London</p>
-    <p class="links"><a href="mailto:junyu.li.24@ucl.ac.uk">Email</a> <a href="cv/Austin_Li_CV.pdf">CV</a> <a href="cv/Austin_Li_CV_quant.pdf">Quantitative CV</a> <a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn</a></p>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="#top" aria-label="Austin Li, back to top">Austin Li<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#quant">Experience</a>
+      <a href="#code">Code</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cv" href="cv/Austin_Li_CV.pdf">CV <span aria-hidden="true">↗</span></a>
   </div>
-  <img src="headshot.jpg" alt="Portrait of Austin Li">
 </header>
+<main id="main" class="page" tabindex="-1">
+  <section class="hero" aria-labelledby="name">
+    <div class="hero-copy">
+      <p class="eyebrow">Financial economics · University College London</p>
+      <h1 id="name">Austin <span class="surname"><span class="given-name">(Junyu)</span> Li</span></h1>
+      <p class="role">PhD candidate in Financial Economics</p>
+      <p class="intro">I study corporate takeovers and the information carried by stock prices.</p>
+      <p class="hero-detail">How trading and competition among bidders shape who acquires whom, and what target shareholders receive.</p>
+      <div class="hero-links">
+        <a class="text-link" href="#research">Explore my research <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="mailto:junyu.li.24@ucl.ac.uk">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="headshot.jpg" alt="Portrait of Austin Li" width="480" height="600" fetchpriority="high">
+      <figcaption>University College London <span>London, UK</span></figcaption>
+    </figure>
+  </section>
 
-<p>I study corporate takeovers and the information carried by stock prices: how trading and competition among bidders shape who acquires whom, and what target shareholders receive. My supervisors are <a href="https://sites.google.com/site/agorbenko/">Alex Gorbenko</a> and <a href="https://sites.google.com/view/mingyang-website/home">Ming Yang</a>. Alongside the PhD I work as a quantitative researcher on futures and options markets under Brian Healy at Decision Science.</p>
-<p>My fields are corporate finance, market microstructure, asset pricing and quantitative finance. Before UCL I completed an MSc in Economics at the London School of Economics and a BA in Political Science and Economics at Vanderbilt University.</p>
+  <section class="section-grid about" aria-labelledby="about-title">
+    <div class="section-heading"><h2 id="about-title">About</h2></div>
+    <div class="section-body about-copy">
+      <p>My supervisors are <a href="https://sites.google.com/site/agorbenko/">Alex Gorbenko</a> and <a href="https://sites.google.com/view/mingyang-website/home">Ming Yang</a>. Alongside the PhD, I work as a quantitative researcher on futures and options markets under Brian Healy at Decision Science.</p>
+      <p>Before UCL, I completed an MSc in Economics at the London School of Economics and a BA in Political Science and Economics at Vanderbilt University.</p>
+      <p class="fields"><span>Research interests</span> Corporate finance · Market microstructure · Asset pricing · Quantitative finance</p>
+    </div>
+  </section>
 
-<h2 id="research">Research</h2>
-
-<div class="paper">
-  <h3>Competition Creates Competition: Stock Prices and the Discovery of Takeover Bidders</h3>
-  <p class="status">Working paper, 2026</p>
-  <p class="abstract">A stronger incumbent bidder can attract a challenger by making the target's stock price more informative. I study a takeover auction in which a prospective buyer observes the price before committing to acquisition preparation. Stronger competition lowers the buyer's acquisition profit at every fixed belief but increases the sensitivity of target shareholders' proceeds to its value. This raises the incentive to trade on information about the challenger. On an open set of primitives, strengthening the incumbent changes uninformative prices into informative prices, with unique trading and on-path preparation outcomes in each economy. Challenger participation and high-value challenger ownership increase. Holding the price experiment fixed restores deterrence. The reversal also arises when the buyer has a more accurate private signal than the investor. The mechanism connects acquisition payments to the information that brings buyers into a takeover contest.</p>
-  <p class="links"><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/main_filled.pdf">Draft</a> <a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/online_appendix_filled.pdf">Online appendix</a> <a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">Code and manuscript</a></p>
-</div>
-
-<h3>Estimating two-stage takeover auctions</h3>
+  <section id="research" class="section-grid" aria-labelledby="research-title">
+    <div class="section-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="research-title">Research</h2></div>
+    <div class="section-body">
+      <article class="paper">
+        <p class="eyebrow">Working paper · 2026</p>
+        <h3>Competition Creates Competition<span class="paper-subtitle">Stock Prices and the Discovery of Takeover Bidders</span></h3>
+        <p class="paper-summary">A stronger incumbent bidder can attract a challenger by making the target’s stock price more informative. I develop a takeover model in which prices help prospective buyers decide whether to prepare an acquisition.</p>
+        <p class="links paper-links"><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/main_filled.pdf">Read the paper ↗</a><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/online_appendix_filled.pdf">Online appendix ↗</a><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">Code and manuscript ↗</a></p>
+        <details class="abstract-disclosure">
+          <summary>Read the full abstract<span class="disclosure-icon" aria-hidden="true"></span></summary>
+          <p class="abstract">A stronger incumbent bidder can attract a challenger by making the target's stock price more informative. I study a takeover auction in which a prospective buyer observes the price before committing to acquisition preparation. Stronger competition lowers the buyer's acquisition profit at every fixed belief but increases the sensitivity of target shareholders' proceeds to its value. This raises the incentive to trade on information about the challenger. On an open set of primitives, strengthening the incumbent changes uninformative prices into informative prices, with unique trading and on-path preparation outcomes in each economy. Challenger participation and high-value challenger ownership increase. Holding the price experiment fixed restores deterrence. The reversal also arises when the buyer has a more accurate private signal than the investor. The mechanism connects acquisition payments to the information that brings buyers into a takeover contest.</p>
+        </details>
+      </article>
+      <article class="ongoing"><h3>Estimating two-stage takeover auctions</h3>
 <p class="status">In progress, with Alex Gorbenko</p>
 <p>Takeover auctions run in two stages: an informal round in which bidders signal interest, and a formal round in which a subset submits binding offers. We estimate a structural model of this process by Bayesian methods, allowing for unobserved target heterogeneity and for selection into the formal stage. The bidding histories come from the background sections of SEC merger filings, extracted with a workflow that ties every recorded fact to the filing text that supports it.</p>
-<p class="links"><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Estimation code</a> <a href="https://gitlab.com/austin.junyu.li/SEC_extract">Extraction pipeline</a></p>
+<p class="links"><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Estimation code</a> <a href="https://gitlab.com/austin.junyu.li/SEC_extract">Extraction pipeline</a></p></article>
+    </div>
+  </section>
 
-<h2 id="quant">Quantitative research</h2>
+  <section id="quant" class="section-grid" aria-labelledby="quant-title">
+    <div class="section-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="quant-title">Quantitative<br> research</h2></div>
+    <div class="section-body experience"><article class="experience-entry"><h3>Decision Science <span class="date">since August 2026</span></h3><p>Options forecasting and execution research. I compare options-implied and price-history models of intraday index volatility, with chronological evaluation and block-bootstrap inference, and test whether the forecasts survive bid–ask costs, fees and execution delays in retrospective trading simulations. I also maintain the research data layer on AWS, including a reduction of some 225 million option quotes to 5 million that preserves the registered simulation results.</p></article>
 
-<h3>Decision Science <span class="date">since August 2026</span></h3>
-<p>Options forecasting and execution research. I compare options-implied and price-history models of intraday index volatility, with chronological evaluation and block-bootstrap inference, and test whether the forecasts survive bid–ask costs, fees and execution delays in retrospective trading simulations. I also maintain the research data layer on AWS, including a reduction of some 225 million option quotes to 5 million that preserves the registered simulation results.</p>
+<article class="experience-entry"><h3>Knollwood Research and Trading <span class="date">January 2025 to August 2026</span></h3><p>Futures research across ten commodities, from minute-bar ingestion and expiry-ranked curves to calendar spreads and rolling signals. I evaluated crude-oil butterfly strategies on 373 million one-second bars with walk-forward validation and multiple-testing controls, compared Momentum Transformer and LSTM models against momentum baselines, and built an international dividend-capture panel of roughly 101,000 events across eight markets.</p></article>
 
-<h3>Knollwood Research and Trading <span class="date">January 2025 to August 2026</span></h3>
-<p>Futures research across ten commodities, from minute-bar ingestion and expiry-ranked curves to calendar spreads and rolling signals. I evaluated crude-oil butterfly strategies on 373 million one-second bars with walk-forward validation and multiple-testing controls, compared Momentum Transformer and LSTM models against momentum baselines, and built an international dividend-capture panel of roughly 101,000 events across eight markets.</p>
+<article class="experience-entry"><h3>Earlier research roles</h3><p>Research assistant at the Chinese University of Hong Kong on semi-parametric estimation for high-dimensional single-index models, 2023 to 2024. Research associate at the UK Energy Research Centre on household credit access and energy price elasticities, 2022 to 2023, with findings presented in the UK Parliament twice.</p></article></div>
+  </section>
 
-<h3>Earlier research roles</h3>
-<p>Research assistant at the Chinese University of Hong Kong on semi-parametric estimation for high-dimensional single-index models, 2023 to 2024. Research associate at the UK Energy Research Centre on household credit access and energy price elasticities, 2022 to 2023, with findings presented in the UK Parliament twice.</p>
+  <section id="code" class="section-grid" aria-labelledby="code-title">
+    <div class="section-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="code-title">Selected code</h2><p>Research in practice.</p></div>
+    <div class="section-body">
+      <ul class="projects">
+        <li><div><span class="project-type">Theory &amp; computation</span><h3><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">Takeover competition <span aria-hidden="true">↗</span></a></h3><p>Manuscript, online appendix and numerical layer, with reported numbers populated from validated numerical output.</p></div><span class="project-tech">Python</span></li>
+        <li><div><span class="project-type">Structural estimation</span><h3><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Bayesian auction estimation <span aria-hidden="true">↗</span></a></h3><p>Two-stage auction screening models with BlackJAX NUTS, Monte Carlo grids and publication figures.</p></div><span class="project-tech">JAX · BlackJAX</span></li>
+        <li><div><span class="project-type">Research data</span><h3><a href="https://gitlab.com/austin.junyu.li/SEC_extract">SEC filing extraction <span aria-hidden="true">↗</span></a></h3><p>Bidding histories from merger filings, organised into a relational deal graph with validation and evidence quotes for every claim.</p></div><span class="project-tech">Python</span></li>
+        <li><div><span class="project-type">Research infrastructure</span><h3><a href="https://gitlab.com/austin.junyu.li/ds-forum">Decision Science research forum <span aria-hidden="true">↗</span></a></h3><p>A research and operations forum for Decision Science.</p></div><span class="project-tech">Next.js · Supabase</span></li>
+      </ul>
+    </div>
+  </section>
 
-<h3>Code</h3>
-<ul class="projects">
-  <li><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">competition-creates-competition</a>: manuscript, online appendix and numerical layer of the takeover paper, with a manifest that fills every reported number from validated numerical output.</li>
-  <li><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Informal_bids</a>: Bayesian estimation of two-stage auction screening models with BlackJAX NUTS, including Monte Carlo grids and publication figures.</li>
-  <li><a href="https://gitlab.com/austin.junyu.li/SEC_extract">SEC_extract</a>: extraction of bidding histories from SEC merger filings into a relational deal graph, with a rulebook-driven validator and evidence quotes for every claim.</li>
-  <li><a href="https://gitlab.com/austin.junyu.li/ds-forum">ds-forum</a>: research and operations forum for Decision Science, built on Next.js and Supabase.</li>
-</ul>
+  <section id="teaching" class="section-grid" aria-labelledby="teaching-title">
+    <div class="section-heading"><span class="section-number" aria-hidden="true">04</span><h2 id="teaching-title">Teaching &amp;<br> presentations</h2></div>
+    <div class="section-body academic-service">
+      <h3>Teaching at UCL</h3><p>Teaching assistant for Further Quantitative Methods (MSIN0302) on the UCL MSc Finance since 2024: weekly tutorials, examination and project marking. Quantitative tutor for the MSc Law and Finance at the UCL Faculty of Laws since April 2026.</p>
+      <h3 id="presentations">Presentations</h3><p>INFORMS Revenue Management and Pricing Section Conference, Imperial College London, 2023.</p>
+    </div>
+  </section>
 
-<h2 id="teaching">Teaching</h2>
-<p>Teaching assistant for Further Quantitative Methods (MSIN0302) on the UCL MSc Finance since 2024: weekly tutorials, examination and project marking. Quantitative tutor for the MSc Law and Finance at the UCL Faculty of Laws since April 2026.</p>
+  <section id="cv" class="section-grid cv-section" aria-labelledby="cv-title">
+    <div class="section-heading"><h2 id="cv-title">Curriculum vitae</h2></div>
+    <div class="section-body cv-links">
+      <a href="cv/Austin_Li_CV.pdf"><span>Academic CV<small>Education, research &amp; teaching</small></span><span class="file-type">PDF ↗</span></a>
+      <a href="cv/Austin_Li_CV_quant.pdf"><span>Quantitative CV<small>Research experience &amp; methods</small></span><span class="file-type">PDF ↗</span></a>
+    </div>
+  </section>
 
-<h2 id="presentations">Presentations</h2>
-<p>INFORMS Revenue Management and Pricing Section Conference, Imperial College London, 2023.</p>
-
-<h2 id="contact">Contact</h2>
-<p><a href="mailto:junyu.li.24@ucl.ac.uk">junyu.li.24@ucl.ac.uk</a><br>
-University College London, Gower Street, London WC1E 6BT<br>
-<a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn</a> <a href="https://gitlab.com/austin.junyu.li">GitLab</a></p>
-
-<footer>Updated September 2026.</footer>
+  <section id="contact" class="section-grid contact" aria-labelledby="contact-title">
+    <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
+    <div class="section-body">
+      <a class="contact-email" href="mailto:junyu.li.24@ucl.ac.uk">junyu.li.24@ucl.ac.uk <span aria-hidden="true">↗</span></a>
+      <div class="contact-bottom"><p>University College London<br>Gower Street, London WC1E 6BT</p><p class="links"><a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn ↗</a><a href="https://gitlab.com/austin.junyu.li">GitLab ↗</a></p></div>
+    </div>
+  </section>
+  <footer><span>Austin (Junyu) Li</span><span>Updated September 2026</span><a href="#top">Back to top ↑</a></footer>
 </main>
 </body>
 </html>
