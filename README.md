@@ -1,7 +1,8 @@
 # Austin Li — academic website
 
-Static HTML, CSS, and a small navigation enhancement. GitLab Pages publishes
-the default branch to https://austin-li.gitlab.io/.
+Static HTML, CSS, and a small navigation enhancement. GitHub Pages publishes
+the `main` branch root from `https://github.com/Austin-j-li/Austin-j-li.github.io`
+to https://austin-j-li.github.io/.
 
 ## Preview
 
@@ -33,8 +34,9 @@ analytics, cookies, external font requests, frameworks, or runtime dependencies.
 ## Release checks
 
 Check desktop and phone layouts, keyboard navigation and abstract expansion,
-the two CV links, paper/appendix links, and the custom 404 page. Run
+the two CV links, paper/brief/slides links, and the custom 404 page. Run
 `node --check assets/site.js` and `git diff --check` before committing.
 
-`.gitlab-ci.yml` copies only the public website files to the Pages artifact.
-After deployment, verify the live HTML and assets, not only the pipeline status.
+`.nojekyll` tells GitHub Pages to serve the static files directly without
+running Jekyll. After pushing to `main`, verify the live HTML, assets, and
+links at https://austin-j-li.github.io/.

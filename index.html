@@ -6,12 +6,12 @@
   <title>Austin (Junyu) Li — Financial Economics, UCL</title>
   <meta name="description" content="Austin (Junyu) Li is a PhD candidate in Financial Economics at UCL. Research on corporate takeovers, information in stock prices, and quantitative finance.">
   <meta name="theme-color" content="#f8f6f0">
-  <link rel="canonical" href="https://austin-li.gitlab.io/">
+  <link rel="canonical" href="https://austin-j-li.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Austin (Junyu) Li — Financial Economics, UCL">
   <meta property="og:description" content="Corporate takeovers, information in stock prices, and quantitative research. Papers, code, and curriculum vitae.">
-  <meta property="og:url" content="https://austin-li.gitlab.io/">
-  <meta property="og:image" content="https://austin-li.gitlab.io/headshot.jpg">
+  <meta property="og:url" content="https://austin-j-li.github.io/">
+  <meta property="og:image" content="https://austin-j-li.github.io/headshot.jpg">
   <meta property="og:image:alt" content="Portrait of Austin Li">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -68,17 +68,17 @@
       <article class="paper">
         <p class="eyebrow">Working paper · 2026</p>
         <h3>Competition Creates Competition<span class="paper-subtitle">Stock Prices and the Discovery of Takeover Bidders</span></h3>
-        <p class="paper-summary">A stronger incumbent bidder can attract a challenger by making the target’s stock price more informative. I develop a takeover model in which prices help prospective buyers decide whether to prepare an acquisition.</p>
-        <p class="links paper-links"><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/main_filled.pdf">Read the paper ↗</a><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition/-/raw/main/docs/online_appendix_filled.pdf">Online appendix ↗</a><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">Code and manuscript ↗</a></p>
+        <p class="paper-summary">A stronger incumbent bidder can induce rival entry by making the target’s stock price more informative. I develop a takeover model in which prices help a potential rival bidder decide whether to pay to prepare a bid.</p>
+        <p class="links paper-links"><a href="https://competition.dealextract.org/paper.pdf">Read the paper ↗</a><a href="https://competition.dealextract.org/">Research brief ↗</a><a href="https://competition.dealextract.org/talk/">Slides ↗</a><a href="https://github.com/Austin-j-li/competition-creates-competition">Code and manuscript ↗</a></p>
         <details class="abstract-disclosure">
           <summary>Read the full abstract<span class="disclosure-icon" aria-hidden="true"></span></summary>
-          <p class="abstract">A stronger incumbent bidder can attract a challenger by making the target's stock price more informative. I study a takeover auction in which a prospective buyer observes the price before committing to acquisition preparation. Stronger competition lowers the buyer's acquisition profit at every fixed belief but increases the sensitivity of target shareholders' proceeds to its value. This raises the incentive to trade on information about the challenger. On an open set of primitives, strengthening the incumbent changes uninformative prices into informative prices, with unique trading and on-path preparation outcomes in each economy. Challenger participation and high-value challenger ownership increase. Holding the price experiment fixed restores deterrence. The reversal also arises when the buyer has a more accurate private signal than the investor. The mechanism connects acquisition payments to the information that brings buyers into a takeover contest.</p>
+          <p class="abstract">A stronger incumbent bidder can induce rival entry through a more informative stock price. I study a takeover auction in which a potential rival bidder sees the target’s stock price before it pays to prepare a bid. When the high class dominates the low class, stronger incumbents never raise acquisition profit at any belief or narrow the target-payoff spread. On the main result’s open set, entry rises, high-class ownership rises when a prepared high-class rival surely beats the strong incumbent, and access to prices raises expected proceeds and net acquisition surplus against the strong incumbent. Under the paper’s default tie rules, uninformative and informative markets coexist exactly on a region of the spread and preparation threshold, informative entry rising in the spread. At an even prior, where an indifferent informed trader may mix and the threshold lies above the prior, research and entry rise with the spread until research caps in the equilibrium in which a purchase after successful research recruits.</p>
         </details>
       </article>
       <article class="ongoing"><h3>Estimating two-stage takeover auctions</h3>
 <p class="status">In progress, with Alex Gorbenko</p>
 <p>Takeover auctions run in two stages: an informal round in which bidders signal interest, and a formal round in which a subset submits binding offers. We estimate a structural model of this process by Bayesian methods, allowing for unobserved target heterogeneity and for selection into the formal stage. The bidding histories come from the background sections of SEC merger filings, extracted with a workflow that ties every recorded fact to the filing text that supports it.</p>
-<p class="links"><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Estimation code</a> <a href="https://gitlab.com/austin.junyu.li/SEC_extract">Extraction pipeline</a></p></article>
+<p class="links"><a href="https://github.com/Austin-j-li/sec-auction">Extraction pipeline ↗</a></p></article>
     </div>
   </section>
 
@@ -95,10 +95,8 @@
     <div class="section-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="code-title">Selected code</h2><p>Research in practice.</p></div>
     <div class="section-body">
       <ul class="projects">
-        <li><div><span class="project-type">Theory &amp; computation</span><h3><a href="https://gitlab.com/austin.junyu.li/competition-creates-competition">Takeover competition <span aria-hidden="true">↗</span></a></h3><p>Manuscript, online appendix and numerical layer, with reported numbers populated from validated numerical output.</p></div><span class="project-tech">Python</span></li>
-        <li><div><span class="project-type">Structural estimation</span><h3><a href="https://gitlab.com/austin.junyu.li/Informal_bids">Bayesian auction estimation <span aria-hidden="true">↗</span></a></h3><p>Two-stage auction screening models with BlackJAX NUTS, Monte Carlo grids and publication figures.</p></div><span class="project-tech">JAX · BlackJAX</span></li>
-        <li><div><span class="project-type">Research data</span><h3><a href="https://gitlab.com/austin.junyu.li/SEC_extract">SEC filing extraction <span aria-hidden="true">↗</span></a></h3><p>Bidding histories from merger filings, organised into a relational deal graph with validation and evidence quotes for every claim.</p></div><span class="project-tech">Python</span></li>
-        <li><div><span class="project-type">Research infrastructure</span><h3><a href="https://gitlab.com/austin.junyu.li/ds-forum">Decision Science research forum <span aria-hidden="true">↗</span></a></h3><p>A research and operations forum for Decision Science.</p></div><span class="project-tech">Next.js · Supabase</span></li>
+        <li><div><span class="project-type">Theory &amp; computation</span><h3><a href="https://github.com/Austin-j-li/competition-creates-competition">Takeover competition <span aria-hidden="true">↗</span></a></h3><p>Manuscript, appendix, interactive research brief and numerical layer, with reported numbers populated from validated numerical output.</p></div><span class="project-tech">Python</span></li>
+        <li><div><span class="project-type">Research data</span><h3><a href="https://github.com/Austin-j-li/sec-auction">SEC merger-auction deal ledger <span aria-hidden="true">↗</span></a></h3><p>Event-by-event bidding histories from SEC merger filings, with source quotations, automated validation and a review cockpit.</p></div><span class="project-tech">Python</span></li>
       </ul>
     </div>
   </section>
@@ -123,10 +121,10 @@
     <div class="section-heading"><h2 id="contact-title">Contact</h2></div>
     <div class="section-body">
       <a class="contact-email" href="mailto:junyu.li.24@ucl.ac.uk">junyu.li.24@ucl.ac.uk <span aria-hidden="true">↗</span></a>
-      <div class="contact-bottom"><p>University College London<br>Gower Street, London WC1E 6BT</p><p class="links"><a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn ↗</a><a href="https://gitlab.com/austin.junyu.li">GitLab ↗</a></p></div>
+      <div class="contact-bottom"><p>University College London<br>Gower Street, London WC1E 6BT</p><p class="links"><a href="https://www.linkedin.com/in/austin-junyu-li-2abb11222/">LinkedIn ↗</a><a href="https://github.com/Austin-j-li">GitHub ↗</a></p></div>
     </div>
   </section>
-  <footer><span>Austin (Junyu) Li</span><span>Updated September 2026</span><a href="#top">Back to top ↑</a></footer>
+  <footer><span>Austin (Junyu) Li</span><span>Updated November 2026</span><a href="#top">Back to top ↑</a></footer>
 </main>
 </body>
 </html>
